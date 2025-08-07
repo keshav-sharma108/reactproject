@@ -1,0 +1,214 @@
+*{
+    background-color: rgb(85, 103, 103);
+}
+.d1{
+
+    width: 180px;
+       background-color: rgba(7, 47, 28, 0.573);
+    height: 660px;
+    position: absolute;top: 40px;left: 25px;
+}
+.d{
+    position: absolute;top: -2px;left: 25px;
+    color: #ac9d9d;
+}
+.r1{
+    width: 1200px;
+    height: 660px;
+      position: absolute;top: 40px;left:206px;
+      background-color: rgb(185, 198, 198);
+}
+.d2{
+    position: relative;top: 50px;
+    color: #fff7f7;
+               background-color: rgba(7, 47, 28, 0.573);
+               font-weight: bolder;font-size: larger;
+}
+.d3{
+        position: relative;top: 100px;
+    color: #fff7f7;
+            background-color: rgba(7, 47, 28, 0.573);
+            font-weight: lighter;
+}
+.d4{
+        color: #fff7f7;
+            background-color: rgba(7, 47, 28, 0.573);
+            font-weight: lighter;
+}
+
+.dd1{
+        position: relative;top: 130px;
+    color: #fff7f7;
+            background-color: rgba(7, 47, 28, 0.573);
+            font-weight: lighter;
+}
+.dd2{
+        position: relative;top: 160px;
+    color: #fff7f7;
+            background-color: rgba(7, 47, 28, 0.573);
+            font-weight: lighter;
+}
+.dd3{
+        position: relative;top: 190px;
+    color: #fff7f7;
+            background-color: rgba(7, 47, 28, 0.573);
+            font-weight: lighter;
+}
+.dd4{
+        position: relative;top: 220px;
+    color: #fff7f7;
+            background-color: rgba(7, 47, 28, 0.573);
+            font-weight: lighter;
+}
+.r2{
+    background-color: #f6f6f6;
+    border: 3px solid white2px 1px;
+    border-radius: 9px;
+    width: 1100px;
+    height: 50px;
+    position: relative;top: 20px;left: 40px;
+
+}
+.bt{
+    width: 30px;height: 30px;
+}
+.r3{
+    font-weight: bold;
+     background-color: #f6f6f6;
+     position: relative;top: 3px;left:-250px;
+     color: #000;
+}
+.r4{
+    font-size: small;
+    font-weight: lighter;
+     background-color: #f6f6f6;
+     position: relative;top: 25px;left:-395px;
+     color: #000;
+}
+.r5{
+    position: relative;top:3px;right: 100px;
+}
+.img{
+    width: 50px;
+    height: 30px;
+ 
+}
+.r6{
+     background-color: #f6f6f6;
+     position: relative;top: 50px;left:-410px ;
+     height: 30px;width: 300px;
+     border: 3px solid white;
+     border-radius: 9px;
+}
+.r7{
+    
+    background-color: #000;color: #f6f6f6;position: absolute;top:95px;right: 60px;
+    height: 35px;
+    border: 3px solid black;
+    border-radius: 8px;
+    padding-top: 1px;
+}
+.us1{
+        background-color: #f6f6f6;
+    border: 3px solid white2px 1px;
+    border-radius: 20px;
+    width: 1100px;
+    height: 470px;
+    position: relative;top: 60px;left: 40px;
+}
+.uss{background-color: #f6f6f6;
+    
+    
+
+
+
+}
+.us2{  background-color: #f6f6f6;
+    position: relative;top: 8px;left: -370px;
+    font-weight: bold;
+    color: #000;
+
+    
+}
+.us3{  background-color: #f6f6f6;
+    position: relative;top: 8px;left: -180px;
+    font-weight: bold;
+    color: #000;
+
+    
+}
+.us4{  background-color: #f6f6f6;
+    position: relative;top: 8px;left: 100px;
+    font-weight: bold;
+    color: #000;
+
+    
+}
+.us5{  background-color: #f6f6f6;
+    position: relative;top: 8px;left: 230px;
+    font-weight: bold;
+    color: #000;
+
+    
+}
+.us6{  background-color: #f6f6f6;
+    position: relative;top: 8px;left: 350px;
+    font-weight: bold;
+    color: #000;
+
+    
+}
+.prr{
+     background-color: #f6f6f6;
+}
+.pr{  background-color: #f6f6f6;
+    position: relative;top: -8px;left: -245px;
+    font-weight: lighter;
+    color: #000;
+
+    
+}
+.pr1{  background-color: #f6f6f6;
+    position: relative;top: -8px;left: -100px;
+    font-weight: lighter;
+    color: #000;
+
+    
+}
+.btn{  background-color: #c1b213;
+    position: relative;top: -3px;right:-100px ;
+    font-weight:lighter;
+    color: #000;
+
+    
+}
+
+.pr3{  background-color: #f6f6f6;
+    position: relative;top: -8px;right: -150px;
+    font-weight:lighter;
+    color: #000;
+
+    
+}
+.ed,.de{
+
+ background-color: #f6f6f6;
+    position: relative;top: -8px;right: -220px;
+    font-weight: lighter;
+    color: #000;
+    font-weight: bold;
+
+    
+
+}
+.pr2{background-color: #f6f6f6;
+}
+
+#ik{
+    background-color: aqua;
+}
+.ii{
+    background-color: rgba(7, 47, 28, 0.573);
+    position: relative;top: 2px;right: 4px;;
+}
+.de{background-color: #f6f6f6;}
